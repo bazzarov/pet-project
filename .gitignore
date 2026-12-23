@@ -18,6 +18,14 @@ coverage/
 playwright-report/
 test-results/
 
+# Database backups
+backups/
+*.dump
+*.dump.sha256
+
+# TypeScript incremental cache
+*.tsbuildinfo
+
 # Logs & OS
 *.log
 npm-debug.log*
